@@ -1,4 +1,4 @@
-Welcome to the cfach-requirements wiki!
+# CFACH Requirements
 
 This is an experiment in capturing system requirements in a GitHub Markdown Wiki.
 
@@ -12,13 +12,13 @@ Personas or Stakeholders used in requirements.
   - [[Cardiothoracic Surgeon]]
   - [[Cardiologist]]
   - [[Nurse]]
-  - Cardiac anesthesiologist
-  - physical therapists
-  - general physicians
-  - Technicians
-  - Nutritionists
-  - Kidney specialists
-- Benefactor
-  - Medical review board
+  - [[Cardiac Anesthesiologist]]
+  - [[Physical Therapist]]
+  - [[Primary Care Physician]]
+  - TODO: Technicians
+  - [[Nutritionist]]
+  - TODO: Kidney Specialist
+- Benefactors
+  - Medical Review Board
 - Administration / Operations / Logistics
 - Researcher
