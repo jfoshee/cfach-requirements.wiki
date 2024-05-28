@@ -1,0 +1,1 @@
+A current patient who is undergoing diagnosis or treatment.
