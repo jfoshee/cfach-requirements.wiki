@@ -4,7 +4,7 @@ This is an experiment in capturing system requirements in a GitHub Markdown Wiki
 
 ## Entities
 
-Personas or Stakeholders used in requirements.
+Roles, Personas or Stakeholders used in requirements.
 
 - [[Patient]]
 - [[Patient Family]]
@@ -15,10 +15,13 @@ Personas or Stakeholders used in requirements.
   - [[Cardiac Anesthesiologist]]
   - [[Physical Therapist]]
   - [[Primary Care Physician]]
-  - TODO: Technicians
   - [[Nutritionist]]
+  - TODO: Technicians
   - TODO: Kidney Specialist
 - Benefactors
   - Medical Review Board
-- Administration / Operations / Logistics
-- Researcher
+- Administration
+  - Operations
+  - Logistics
+- Research
+  - TODO: Get info on researcher role(s)
