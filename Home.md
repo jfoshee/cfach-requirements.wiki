@@ -23,5 +23,7 @@ Roles, Personas or Stakeholders used in requirements.
 - Administration
   - Operations
   - Logistics
+  - Legal
+  - Systems
 - Research
   - TODO: Get info on researcher role(s)
