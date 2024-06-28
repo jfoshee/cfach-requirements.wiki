@@ -20,6 +20,7 @@ Roles, Personas or Stakeholders used in requirements.
   - TODO: Kidney Specialist
 - Benefactors
   - Medical Review Board
+- [[Hospital]]
 - Administration
   - Operations
   - Logistics
