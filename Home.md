@@ -28,3 +28,11 @@ Roles, Personas or Stakeholders used in requirements.
   - Systems
 - Research
   - TODO: Get info on researcher role(s)
+
+## Workflows
+
+- [[New Patient]]
+- [[New Echocardiogram]]
+
+
+
