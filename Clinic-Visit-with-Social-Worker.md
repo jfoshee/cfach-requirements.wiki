@@ -32,6 +32,10 @@ We propose this process for entering the visit information:
 
 1. SW inputs the Patient ID
     - If the patient does not yet have an ID there is an option to create a new Patient ID.
+    - The Patient ID should be easy for a human to transcribe without errors
+      - It should be an alphanumeric string of a fixed length (e.g., 8 characters)
+      - It should be case-insensitive
+      - It should exclude confusing characters like 'O', '0', 'I', '1', 'l'.
 2. SW is assisted in creating a new record to update the financial ledger (budget) for the Patient.
 3. SW is assisted in creating a new record for the Patient’s prescription refill date.
 4. SW is assisted in creating a new record for the Patient’s next clinical visit date.
