@@ -10,10 +10,12 @@ The Social Worker may also act as an interpreter in the exam room.
 
 ## Information Captured
 
+During the visit the SW captures the following:
+
 - SW writes notes in a diary
 - SW notes the date of the next clinical appointment
 - SW takes prescription information
-- SW notes when the prescription needs to be refilled
+- SW notes the date the prescription needs to be refilled
 - SW takes requests / orders for other labs or exams (e.g. chest x-ray)
 - SW takes [[Echocardiogram]] report or recording
   - Could be hard copy paper report or digital
@@ -22,6 +24,26 @@ The Social Worker may also act as an interpreter in the exam room.
   - Digital copy is copied onto a USB flash drive
     - The patient or SW must provide the drive?
 
-  
+## Recording the Visit
 
+When the SW returns to the office, the above information is recorded in the System.
 
+We propose this process for entering the visit information:
+
+1. SW inputs the Patient ID
+    - If the patient does not yet have an ID there is an option to create a new Patient ID.
+2. SW is assisted in creating a new record to update the financial ledger (budget) for the Patient.
+3. SW is assisted in creating a new record for the Patient’s prescription refill date.
+4. SW is assisted in creating a new record for the Patient’s next clinical visit date.
+
+In conjunction with steps 3 and 4 the System creates reminders for the SW for the dates. The reminders are set for 2 days prior to the event date. 
+
+The reminders help the SW to line up funds transfers and travel assistance in advance so that the event is not missed.
+
+The reminders should be “shareable” or “transferable” to another colleague so that in the event that the SW is unavailable, a colleague may take care of them.
+
+## Current Implementation
+
+We propose to continue using Google Sheets as the system of record for the above records. Each table is in a different Sheet.
+
+We propose to use Google Calendar for the reminders.
