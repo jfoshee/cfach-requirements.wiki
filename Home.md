@@ -8,6 +8,7 @@ Roles, Personas or Stakeholders used in requirements.
 
 - [[Patient]]
 - [[Patient Family]]
+- [[Social Worker]]
 - Clinicians
   - [[Cardiothoracic Surgeon]]
   - [[Cardiologist]]
