@@ -1,4 +1,3 @@
-# Current System
 
 The current systems of record are Google Sheets spreadsheet and a Trello board.
 
