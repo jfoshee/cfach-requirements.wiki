@@ -36,3 +36,7 @@ Roles, Personas or Stakeholders used in requirements.
 - [[New Patient]]
 - [[New Echocardiogram]]
 
+## Additional Requirements
+
+- [[Technology]]
+- [[Current System]]
