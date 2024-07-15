@@ -39,4 +39,5 @@ Roles, Personas or Stakeholders used in requirements.
 ## Additional Requirements
 
 - [[Technology]]
+- [[Architecture]]
 - [[Current System]]
