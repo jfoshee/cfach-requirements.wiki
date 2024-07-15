@@ -16,15 +16,25 @@ $otherFiles = $markdownFiles | Where-Object { $_.Name -ne "Home.md" }
 # Initialize the output file
 Set-Content -Path $outputFile -Value ""
 
-# Function to append file content with heading
+# Function to append file content with heading if necessary
 function AppendFileContent {
     param (
         [string]$filePath
     )
     $fileNameWithoutExtension = [System.IO.Path]::GetFileNameWithoutExtension($filePath)
     $heading = $fileNameWithoutExtension -replace "-", " "
+
+    # Read the first line to check if it is an H1 heading
+    $firstLine = Get-Content -Path $filePath -TotalCount 1
+    $addHeading = $firstLine -notmatch "^# "
+
+    # Read the entire file content
     $content = Get-Content -Path $filePath
-    Add-Content -Path $outputFile -Value "# $heading`n"
+
+    if ($addHeading) {
+        Add-Content -Path $outputFile -Value "# $heading`n"
+    }
+
     Add-Content -Path $outputFile -Value $content
     Add-Content -Path $outputFile -Value "`n"
 }
