@@ -40,14 +40,31 @@ We propose this process for entering the visit information:
 3. SW is assisted in creating a new record for the Patient’s prescription refill date.
 4. SW is assisted in creating a new record for the Patient’s next clinical visit date.
 
-In conjunction with steps 3 and 4 the System creates reminders for the SW for the dates. The reminders are set for 2 days prior to the event date. 
+In conjunction with steps 3 and 4 the System creates reminders for the SW for the dates. The reminders are set for 2 days prior to the event date.
 
 The reminders help the SW to line up funds transfers and travel assistance in advance so that the event is not missed.
 
 The reminders should be “shareable” or “transferable” to another colleague so that in the event that the SW is unavailable, a colleague may take care of them.
 
-## Current Implementation
+## Proposed Design
 
-We propose to continue using Google Sheets as the system of record for the above records. Each table is in a different Sheet.
+We propose to continue using Google Sheets as the system of record for the above records. Each table is in a different Sheet as described in [[Current System]].
 
 We propose to use Google Calendar for the reminders.
+
+### Proposed UX
+
+We propose a user experience like the following:
+
+- The first dialog:
+  - Text box labeled "Patient ID"
+  - A Default button labeled "Record Visit"
+  - Button labeled New Patient
+- The second dialog (replaces the first after pushing either button)
+  - Label with Patient ID at the top
+  - A text box labeled "Visit Date"
+  - A text box labeled "Procedure"
+  - A text box labeled "Cost"
+  - A text box labeled "Drug Refill Date"
+  - A text box labeled "Next Appointment Date"
+  - A "Submit" button
