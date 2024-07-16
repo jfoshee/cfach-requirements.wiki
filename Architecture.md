@@ -5,9 +5,9 @@ The tests should be written in Gherkin.
 
 There should be two types of Behavioral tests: UI and API.
 
-The Step Definitions should only depend on protocol Drivers written in .NET.
+The Step Definitions should only depend on protocol Drivers written in .NET, or on Stubs for 3rd party services.
 There should be a UI Driver and an API Driver for our system.
-There should be drivers for 3rd party services such as Google Sheets and Google Calendar.
+There should be Stubs for 3rd party services such as Google Sheets and Google Calendar.
 
 The Step Definitions must have no direct implementation knowledge.
 
@@ -36,6 +36,10 @@ A good Behavior-Driven Development (BDD) scenario should be clear, concise, and 
 8. Consistent Naming: Use consistent terminology and naming conventions throughout the scenarios to maintain clarity and avoid confusion.
 
 The Scenarios should describe how the System should behave, not how the user should behave.
+
+Each `Then` step should be responsible for verifying a single outcome so that step definitions are focused and reusable.
+
+There can be multiple Scenarios per Feature.
 
 ### UI Driver
 

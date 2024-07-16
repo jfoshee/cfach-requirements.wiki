@@ -51,6 +51,7 @@ The reminders should be “shareable” or “transferable” to another colleag
 We propose to continue using Google Sheets as the system of record for the above records. Each table is in a different Sheet as described in [[Current System]].
 
 We propose to use Google Calendar for the reminders.
+Google Calendar makes it possible to forward calendar events, so sharing is not something we need to implement.
 
 ### Proposed UX
 
