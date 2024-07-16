@@ -62,7 +62,7 @@ We propose a user experience like the following:
   - A Default button labeled "Record Visit"
   - Button labeled "New Patient"
     - Prompts for Patient Name
-    - Creates a new Patient ID
+    - The System creates a new Patient ID
 - The second dialog (replaces the first after pushing either button)
   - Label with Patient ID at the top
   - Label with the Patient Name
