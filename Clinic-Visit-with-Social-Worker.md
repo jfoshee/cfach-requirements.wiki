@@ -59,9 +59,12 @@ We propose a user experience like the following:
 - The first dialog:
   - Text box labeled "Patient ID"
   - A Default button labeled "Record Visit"
-  - Button labeled New Patient
+  - Button labeled "New Patient"
+    - Prompts for Patient Name
+    - Creates a new Patient ID
 - The second dialog (replaces the first after pushing either button)
   - Label with Patient ID at the top
+  - Label with the Patient Name
   - A text box labeled "Visit Date"
   - A text box labeled "Procedure"
   - A text box labeled "Cost"
