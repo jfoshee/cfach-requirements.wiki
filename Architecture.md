@@ -40,6 +40,7 @@ The Scenarios should describe how the System should behave, not how the user sho
 Each `Then` step should be responsible for verifying a single outcome so that step definitions are focused and reusable.
 
 There can be multiple Scenarios per Feature.
+A Feature should be 1 file (code block).
 
 ### UI Driver
 
