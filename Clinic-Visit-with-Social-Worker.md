@@ -58,6 +58,14 @@ We propose to continue using Google Sheets as the system of record for the above
 We propose to use Google Calendar for the reminders.
 Google Calendar makes it possible to forward calendar events, so sharing is not something we need to implement.
 
+### Patient ID
+
+- Use hyphen `-` for the separator.
+- Use 3 characters for the random suffix.
+- Use upper-case for the server.
+- Tolerate other separators from client: `[ '_', '=', '/', '\', '|', '~' ]`
+  - As well as other common Unicode dashes (e.g. em dash) that can be created in word processors.
+
 ### Proposed UX
 
 We propose a user experience like the following:
