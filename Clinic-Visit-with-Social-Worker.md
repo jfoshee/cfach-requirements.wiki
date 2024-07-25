@@ -34,8 +34,13 @@ We propose this process for entering the visit information:
     - If the patient does not yet have an ID there is an option to create a new Patient ID.
     - The Patient ID should be easy for a human to transcribe without errors
       - It should be an alphanumeric string of a fixed length (e.g., 8 characters)
-      - It should be case-insensitive
+      - The back-end should be case-insensitive with respect to the ID in requests
+        - But, the server should be consistent in always using the same case
       - It should exclude confusing characters like 'O', '0', 'I', '1', 'l'.
+      - It should start with the patient's initials so it is easy to detect errors.
+      - It should have a separator between initials and a few random characters like `-` (e.g. jfk-4b2h).
+      - The back-end should tolerate other separators used in the ID in requests (e.g. underscore `jfk_4b2h`)
+        - But, the server should be consistent in always using the same separator
 2. SW is assisted in creating a new record to update the financial ledger (budget) for the Patient.
 3. SW is assisted in creating a new record for the Patient’s prescription refill date.
 4. SW is assisted in creating a new record for the Patient’s next clinical visit date.
