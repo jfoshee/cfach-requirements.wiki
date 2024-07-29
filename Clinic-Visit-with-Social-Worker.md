@@ -87,3 +87,52 @@ We propose a user experience like the following:
   - A text box labeled "Drug Refill Date"
   - A text box labeled "Next Appointment Date"
   - A "Submit" button
+
+### Google Sheets Storage
+
+#### Scenario: Patient exists in spreadsheet with ID, next row blank
+
+    Given a Patient exists in database with name "Ex Pat" and ID "EP-1234"
+    And in the Budget Google Sheet on Row 10 is Patient Name "Ex Pat"
+    And in the Budget Google Sheet on Row 10 is Patient ID "EP-1234"
+    And in the Budget Google Sheet Row 11 is blank
+    And the Social Worker is on the record visit form for patient with ID "EP-1234"
+    When the Social Worker inputs the visit date "2024-07-16"
+    And the Social Worker inputs the procedure "Echo"
+    And the Social Worker inputs the cost "5000"
+    And the Social Worker clicks "Submit"
+    Then in the Budget Google Sheet on Row 11 is Procedure "Echo"
+    And in the Budget Google Sheet on Row 11 is Cost "5000"
+
+#### Scenario: Patient exists in spreadsheet with ID, next row populated
+
+    Given a Patient exists in database with name "Ex Pat" and ID "EP-1234"
+    And in the Budget Google Sheet on Row 10 is Patient Name "Ex Pat"
+    And in the Budget Google Sheet on Row 10 is Patient ID "EP-1234"
+    And in the Budget Google Sheet on Row 11 is Procedure "Consultation"
+    And in the Budget Google Sheet on Row 11 is Cost "2000"
+    And the Social Worker is on the record visit form for patient with ID "EP-1234"
+    When the Social Worker inputs the visit date "2024-07-16"
+    And the Social Worker inputs the procedure "Echo"
+    And the Social Worker inputs the cost "6000"
+    And the Social Worker clicks "Submit"
+    Then in the Budget Google Sheet on Row 12 is Procedure "Echo"
+    And in the Budget Google Sheet on Row 12 is Cost "6000"
+
+#### Scenario: Patient does not exist in spreadsheet
+
+    Given a Patient exists in database with name "New Pat" and ID "NP-4321"
+    And the Social Worker is on the record visit form for patient with ID "NP-4321"
+    And in the Budget Google Sheet on Row 20 is Patient Name "Ex Pat" and Patient ID "EP-1234"
+    And in the Budget Google Sheet Row 21 is blank
+    And in the Budget Google Sheet Row 22 is blank
+    And in the Budget Google Sheet Row 23 is blank
+    And in the Budget Google Sheet there 23 rows of data
+    When the Social Worker inputs the visit date "2024-07-16"
+    And the Social Worker inputs the procedure "Consultation"
+    And the Social Worker inputs the cost "2000"
+    And the Social Worker clicks "Submit"
+    Then the Budget Google Sheet has 24 rows
+    And in the Budget Google Sheet on Row 24 is Patient Name "New Pat" and Patient ID "NP-4321"
+    And in the Budget Google Sheet on Row 24 is Procedure "Consultation"
+    And in the Budget Google Sheet on Row 24 is Cost "2000"
