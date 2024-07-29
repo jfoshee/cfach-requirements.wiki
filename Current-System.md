@@ -32,7 +32,8 @@ Headers in Row 3 starting in Column C:
     - Month name section heading
     - "Opening Balance"
     - Date in format `"dd/MM/yyyy"`
-    - Malformed dates like `"7/2./2024"`
+      - Sometimes dots used instead of slashes e.g. `"09.07.2024"` (for July 9th)
+    - Malformed dates like `"7/2./2024"` (for February 7th)
     - Blank
 - `"Patients Name"`
   - Contains a patient's name in simple format `<First> <Last>` or `<First> <Middle> <Last>`
