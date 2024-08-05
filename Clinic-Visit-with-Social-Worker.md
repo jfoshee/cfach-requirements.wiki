@@ -88,6 +88,16 @@ We propose a user experience like the following:
   - A text box labeled "Next Appointment Date"
   - A "Submit" button
 
+### Data Model
+
+- Each Patient should have a budget or "Approved Funds"
+  - TODO: Does it reset each year?
+  - "Running balance" will be calculated
+- There can be multiple Clinical Visits per Patient
+- There can be multiple Procedures per Clinical Visit
+- Each Procedure has a Cost
+- TODO: Is there a comment per Procedure or per Clinical Visit?
+
 ### Google Sheets Storage
 
 #### Scenario: Patient exists in spreadsheet with ID, next row blank
